@@ -1,0 +1,25 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Binary files
+*.bin
+*.hex
+
+# Build directories
+build/
+dist/
+
+# IDE files
+*.swp
+*.swo
+*.swn
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# MSP430 specific
+*.out
+*.elf
+*.map
